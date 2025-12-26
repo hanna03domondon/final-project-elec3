@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="panel__header">
+                <div class="label">Mode</div>
+                <div class="badge" aria-live="polite">Calculator</div>
+            </header>
+
+            <div class="display" aria-live="polite">
+                <input type="text" id="display" placeholder="0" readonly>
+            </div>
+
+            <div class="keypad" id="keypad" aria-label="Calculator keypad">
+                <button class="key key--ghost" data-action="clear">AC</button>
+                <button class="key key--ghost" data-action="delete">⌫</button>
+                <button class="key key--operator" data-value="/">÷</button>
+                <button class="key key--operator" data-value="*">×</button>
+
+                <button class="key" data-value="7">7</button>
+                <button class="key" data-value="8">8</button>
+                <button class="key" data-value="9">9</button>
+                <button class="key key--operator" data-value="-">−</button>
+
+                <button class="key" data-value="4">4</button>
+                <button class="key" data-value="5">5</button>
+                <button class="key" data-value="6">6</button>
+                <button class="key key--operator" data-value="+">+</button>
+
+                <button class="key" data-value="1">1</button>
+                <button class="key" data-value="2">2</button>
+                <button class="key" data-value="3">3</button>
+                <button class="key key--ghost" data-value=".">•</button>
+
+                <button class="key key--wide" data-value="0">0</button>
+                <button class="key key--accent" data-action="equals">=</button>
+            </div>
+            <footer class="panel__footer">
+                <p class="hint">Keyboard: digits, + − × ÷, Enter =, Backspace delete, Esc clear</p>
+            </footer>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

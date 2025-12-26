@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="panel__header">
+                <div class="label">Mode</div>
+                <div class="badge">Stopwatch</div>
+            </header>
+
+            <div class="display stopwatch-display" aria-live="polite">
+                <span class="time-part" id="hours">00</span>
+                <span class="separator">:</span>
+                <span class="time-part" id="minutes">00</span>
+                <span class="separator">:</span>
+                <span class="time-part" id="seconds">00</span>
+                <span class="separator">:</span>
+                <span class="time-part" id="milliseconds">00</span>
+            </div>
+
+            <div class="keypad keypad--dual" id="controls" aria-label="Stopwatch controls">
+                <button class="key key--accent" id="startStop">
+                    <span class="pill__text" id="startStopText">Start</span>
+                </button>
+                <button class="key key--ghost" id="resetBtn">Reset</button>
+            </div>
+
+            <footer class="panel__footer">
+                <p class="hint">Keyboard: space start/stop · R reset</p>
+            </footer>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

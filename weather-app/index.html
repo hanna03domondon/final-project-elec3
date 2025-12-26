@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Weather Scout</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<div class="app" id="app">
+		<header class="topbar">
+			<div class="branding">
+				<div class="dot"></div>
+				<div>
+					<p class="eyebrow">OpenWeather powered</p>
+					<h1>Weather App</h1>
+				</div>
+			</div>
+			<div class="controls">
+				<label class="toggle" aria-label="Toggle dark mode">
+					<input type="checkbox" id="theme-toggle" />
+					<span class="track">
+						<span class="thumb" aria-hidden="true"></span>
+						<span class="icon sun" aria-hidden="true">☀</span>
+						<span class="icon moon" aria-hidden="true">🌙</span>
+					</span>
+					<span class="toggle-label">Dark mode</span>
+				</label>
+			</div>
+		</header>
+
+		<main class="content">
+			<section class="panel search-panel">
+				<form id="search-form" class="search">
+					<div class="field">
+						<label for="city-input">Search city</label>
+						<input id="city-input" name="city" type="text" placeholder="e.g. Madrid, Tokyo" required />
+					</div>
+					<button type="submit">Get forecast</button>
+				</form>
+				<p class="status" id="status" role="status" aria-live="polite"></p>
+			</section>
+
+			<section class="panel current" aria-label="Current weather">
+				<div class="current-header">
+					<div>
+						<p class="eyebrow" id="current-location">No city yet</p>
+						<h2 id="current-temp">--°</h2>
+						<p id="current-desc">Search a city to begin.</p>
+						<div class="meta" id="current-meta"></div>
+					</div>
+					<img id="current-icon" class="weather-icon" alt="" />
+				</div>
+			</section>
+
+			<section class="panel forecast" aria-label="5 day forecast">
+				<div class="panel-heading">
+					<h3>Next 5 days</h3>
+					<p class="eyebrow" id="forecast-subtitle">Waiting for a city…</p>
+				</div>
+				<div class="forecast-grid" id="forecast-grid" aria-live="polite"></div>
+			</section>
+		</main>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
